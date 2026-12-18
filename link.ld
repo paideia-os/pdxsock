@@ -3,7 +3,7 @@
  * #1976). ENTRY(_start), .text at 0x00400000, .data at 0x00600000,
  * .bss contiguous with .data (no fixed-address gap between .data and
  * .bss -- see mkfs.pdxfs/link.ld's own note on why:
- * tools/verify-user-image-extent.sh in paideia-os fails the build if
+ * tools/gates/verify-user-images.py in paideia-os fails the build if
  * a PT_LOAD reacquires a hole).
  */
 
