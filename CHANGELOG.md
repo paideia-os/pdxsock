@@ -23,7 +23,7 @@ Version discipline:
 -->
 
 
-## [Unreleased]
+## [1.3.0] - 2026-12-20
 
 ### Added
 - **v1.3.0 wave: real UDP client, TCP mirror server, poll-assisted

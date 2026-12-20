@@ -2,7 +2,7 @@
 
 **Wave:** R100 (user-space networking tools -- paideia-os
 `design/networking/r100-user-tools-plan.md` §7 + §13.6).
-**Overall status:** **v1.2.2 hotfix landed** (2026-09-12; pdxsock#18).
+**Overall status:** **v1.3.0 landed** (2026-12-20; UDP client, TCP mirror server, poll-assisted drain, UDP echo smoke).
 **Current milestone:** M5-001 (dual-signed release source:
 `release/manifest.pdxsig.txt` + `release/RELEASE-1.2.0.md` +
 `doc/pdxsock.pdxdoc` + CHANGELOG.md `[1.2.0]` stanza +
@@ -15,7 +15,7 @@ Before that: v1.1-B (semantic-pipe emission wire:
 `SockSessionRecord@0.1` via `sys_semantic_send` SC+ ID 115) -- landed.
 Before that: v1.1-A (real-body extraction; real socket-syscall path
 over sysnos 87..94) -- landed.
-**Version:** 1.2.2 (tag `v1.2.2` -- hotfix over v1.2.1 for
+**Version:** 1.3.0 (tag `v1.3.0`, 2026-12-20; previous `v1.2.2` -- hotfix over v1.2.1 for
 pdxsock#18 --dry-run UDP fabrication; source-only delta, no
 release-source regeneration). See CHANGELOG `[1.2.2]` stanza for
 the root-cause narrative and the `pdxsock_dry_udp_refuse` gate-hoist
